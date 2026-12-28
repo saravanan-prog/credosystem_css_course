@@ -1,0 +1,17 @@
+.txt-white {
+    color :white;
+}
+
+.bg-red{
+    background-color: red;
+}
+.bg-grn{
+  background-color: green;
+}
+
+.fs-32{
+    font-size:32px;
+}
+.fs-64{
+    font-size:64px;
+}
