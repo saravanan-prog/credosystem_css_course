@@ -1,5 +1,5 @@
-# 1️⃣ Introduction to CSS
-### Topics:
+## Introduction to CSS
+Topics:
 -    What is CSS
 -    Types of CSS
 -    Inline CSS
@@ -8,9 +8,9 @@
 -    CSS syntax
 -    CSS comments
 
-# 2️⃣ CSS Selectors
+## CSS Selectors
 
-### Topics:
+Topics:
 
 -    Element selector
 -    Class selector
@@ -19,9 +19,9 @@
 -    Group selector
 -    Attribute selector
 
-# 3️⃣ CSS Colors & Backgrounds
+## CSS Colors & Backgrounds
 
-### Topics:
+Topics:
 
 -    Color values
 -    name
@@ -33,8 +33,8 @@
 -    Background position
 -    Background size
 
-# 4️⃣ CSS Box Model 📦
-### Topics:
+## CSS Box Model 
+Topics:
 
 - Margin
 - Border
@@ -43,8 +43,9 @@
 - Height
 - Box sizing
 
-# 5️⃣ CSS Text & Fonts
-### Topics
+## CSS Text & Fonts
+
+Topics
  - Font family
  - Font size
  - Font weight
@@ -53,8 +54,9 @@
  - Line height
  - Letter spacing
 
-# 6️⃣ CSS Layout Basics
-### Topics:
+## CSS Layout Basics
+
+Topics:
 - Display property
 - Block elements
 - Inline elements
@@ -62,16 +64,16 @@
 - Visibility
 - Overflow
 
-# 7️⃣ Positioning in CSS
-- Topics:
-- Static
-- Relative
-- Absolute
-- Fixed
-- Sticky
-- Z-index
+## Positioning in CSS
+Topics:
+    - Static
+    - Relative
+    - Absolute
+    - Fixed
+    - Sticky
+    - Z-index
 
-# 8️⃣ Flexbox (Modern Layout)
+## Flexbox (Modern Layout)
 
 ### Topics:
 
@@ -82,9 +84,9 @@
 - gap
 - flex-wrap
 
-# 9️⃣ CSS Grid
+##  CSS Grid
 
-### Topics:
+
 
 - Grid container
 - Grid items
@@ -93,25 +95,25 @@
 - Grid gap
 - Grid template areas
 
-# 🔟 Responsive Design 📱
-### Topics:
+## Responsive Design
+Topics:
 
 - Media queries
 - Mobile-first design
 - Responsive layouts
 
-# 1️⃣1️⃣ CSS Transitions & Animations
+## CSS Transitions & Animations
 
-### Topics:
+Topics:
 
 - Transition property
 - Transform
 - Keyframes
 - Animation
 
-# 1️⃣2️⃣ Advanced CSS
+## Advanced CSS
 
-### Topics:
+Topics:
 
 - Pseudo classes (:hover, :focus)
 - Pseudo elements (::before, ::after)
