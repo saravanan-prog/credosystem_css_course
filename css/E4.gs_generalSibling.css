@@ -1,6 +1,0 @@
-/* General Sibling (~) */
-
- h1 ~ p {
-    background-color: red;
-    color:white;
-}

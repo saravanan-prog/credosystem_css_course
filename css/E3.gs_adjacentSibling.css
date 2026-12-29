@@ -1,8 +1,0 @@
-/*  Adjacent Sibling (+) = nearby element only*/
-
-  h1 + p  {
-    background-color: green;
-    color:white;
-  }
-
-

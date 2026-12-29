@@ -1,9 +1,0 @@
-.count-name > p::before {
-    color:red;
-    content :"Mr. "
-}
-
-.count-name > p::after {
-    color:green;
-    content :" MCA., "
-}
