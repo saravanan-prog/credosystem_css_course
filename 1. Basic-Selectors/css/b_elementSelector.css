@@ -1,0 +1,9 @@
+p {
+    color : white;
+    background-color: green;
+}
+
+li {
+    list-style-type: none;
+    font-size: 33px;
+}
