@@ -1,43 +1,16 @@
-<!DOCTYPE html>
-<html>
-<head>
+input[type = password]{
     
-    <title>Group selector</title>
-    <link rel="stylesheet" href="./css/D_attributeSelector.css">
-    
-</head>
-<body>
+    background-color: blue;
+    color:white;
+}
 
-    <div class="row">
-        <label>Text</label>
-        <input 
-            type="text" 
-            id="candidate-name" 
-            name="candidate-name"
-        />
+input[type=email]{
+    background-color: red;
+    color:white;
+    font-size: 16px;
+}
 
-    </div>
-
-    <div class="row">
-        <label>Password</label>
-        <input 
-            type="password" 
-            id="password" 
-            name="password"
-        />
-
-    </div>
-
-    <div class="row">
-        <label>email</label>
-        <input 
-            type="email" 
-            id="email"
-        />
-
-    </div>
- 
-    
-</body>
-
-</html>
+input[type=checkbox]{
+    width: 100px;
+    height: 100px;
+}

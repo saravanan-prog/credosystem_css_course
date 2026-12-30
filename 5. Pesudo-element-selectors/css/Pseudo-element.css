@@ -1,0 +1,32 @@
+
+#name-list{
+    counter-reset:pragraph;
+    
+}
+
+
+p::before{
+    counter-increment: pragraph;
+    content: counter(pragraph) ". "
+}
+
+p::after{
+    content:" MCA";
+    text-decoration:overline;
+}
+
+
+/* Example 2 */
+
+ul{
+    counter-reset:uorsection;
+}
+
+li{
+    list-style-type: none;
+}
+
+li::before{
+    counter-increment:uorsection;
+    content:counters(uorsection,".") " ";
+}
