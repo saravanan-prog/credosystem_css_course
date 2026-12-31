@@ -1,0 +1,11 @@
+
+body{
+    background-color: rgb(63, 100, 100);
+    color:rgb(234, 166, 166);
+    background-image: url("../Assets/Image/plantbg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
