@@ -1,14 +1,11 @@
+/* max-width -  Mobile Responsive */
+
+
 .container{
     border:2px solid red;
-    margin:25px;
-    width:400px;
-    max-width: 500px;  
-   /* max-width -  Mobile Responsive */
+    
+   
 }
 
 
-/**
-  => if sets maximum width an element thats end
-  => if increase normal width property not affect.
-**/
 

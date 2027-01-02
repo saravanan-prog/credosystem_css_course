@@ -1,6 +1,8 @@
+ /* min-width  content size increase automatic grow-up */
+
 .container > p{
     border:2px solid red;
-    min-width: 40px;  /* content size increase automatic grow-up */
+    min-width: 40px; 
 }
 
 
