@@ -1,7 +1,7 @@
 
 .container  {
     border:2px solid green;
-    
+    min-height: 20px;
 }
 
 
